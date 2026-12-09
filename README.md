@@ -8,7 +8,7 @@
 
 - ***Machine Learning*** :  Supervised learning ,fine-tuning, and deploying LLM applications , Monitor and log training processes.
 - ***Model deployment*** : monitoring models within production environments, CI/CD, ONNX , version control, and performance monitoring.
-- ***NLP*** : Transformer-based models with PyTorch , text matching .
+- ***NLP*** : Transformer-based models with Pytorch , text matching . Open Source TTS models
 - ***Computer Vision*** : CNN's .
 
 ### 🧰 Languages and Tools
