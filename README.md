@@ -60,7 +60,6 @@
 
 ## Statistics
 
-<img src="https://ghstats.dev/api/card?username=T-droid-Ollila&theme=radical" alt="GitHub Stats Card" />
 
 <img align="center" src="https://github-readme-stats-fast.vercel.app/api/top-langs/?username=T-droid-Ollila&layout=compact&theme=tokyonight&border_radius=10&hide=css,html" alt="Ollila's Top Languages" height="180" />
 
