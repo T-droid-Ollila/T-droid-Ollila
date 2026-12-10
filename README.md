@@ -68,7 +68,7 @@
 ![](https://github-profile-summary-cards.vercel.app/api/cards/productive-time?username=T-droid-Ollila&theme=github_dark)
 
 ---
-
+![Ollila Simiyu's GitHub stats](https://github-readme-stats-fast.vercel.app/api?username=T-droid-Ollila&show_icons=true&theme=dark)
 ---
 ### Top repositories
 
